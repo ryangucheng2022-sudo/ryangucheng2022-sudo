@@ -1,8 +1,8 @@
 # Ryan Song · Ryan打工记
 
-我把经营管理里的真实工作，拆成可复用、可验收的 AI 工作流。「Ryan打工记」写实践和踩坑，这里分享工具与示例，也写清楚怎么验证结果。
+「Ryan打工记」记录我对企业管理的实践：从战略经营、组织与人才，到业务流程、数据与智能。我关注怎样把各领域的真实工作变成可复用、可验收的 AI 工作流。公众号写实践和踩坑，这里分享工具与示例，也写清楚怎么验证结果。
 
-I build practical, verifiable AI workflows for business operations. This is where I share the tools and examples behind that work.
+I write about how organizations work, from strategy and people to processes, data, and AI. Here I share tools and examples for building reusable workflows and verifying that they work.
 
 ## 开源工具 · Open-source tools
 
