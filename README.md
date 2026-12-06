@@ -4,6 +4,14 @@
 
 Ryan at Work is my field journal on enterprise management, from strategy and people to business processes, data, and AI. I turn real work across these areas into reusable AI workflows with clear acceptance criteria. I write about what worked and what didn’t on WeChat; here I share tools, examples, and ways to verify the results.
 
+## 代表作 · Featured project
+
+### [DCET Agent Playbook](https://github.com/ryangucheng2022-sudo/dcet-agent-playbook)
+
+从领域能力出发，判断该建什么 Agent，再把人机边界、任务书和验收证据写清楚。含 DCET V0.1 一页框架、可复制的模板和完整虚构案例。
+
+A practical playbook for turning domain capabilities into verifiable AI agent projects. Includes the one-page DCET V0.1 framework, reusable task brief and acceptance templates, and a worked fictional example.
+
 ## 开源工具 · Open-source tools
 
 ### 经营分析与报表 · Analytics & reporting
