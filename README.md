@@ -16,9 +16,9 @@ A practical playbook for turning domain capabilities into verifiable AI agent pr
 
 ### 经营分析与报表 · Analytics & reporting
 
-- [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) · `v0.1.0` — 在非 Windows 环境检查 PBIX、校验 PBIP，并通过 Windows 验证 DAX 和报表截图。
+- [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) · `v0.1.0` — 跨平台 Power BI 开发工具包：在 macOS/Linux 上解析 PBIX、开发和校验原生 PBIP（TMDL 语义模型、PBIR 报表），在 Windows 上对账 DAX 结果并截图验收。
 
-  Inspect PBIX files, lint PBIP projects on macOS or Linux, and verify DAX results and report screenshots on Windows.
+  A cross-platform Power BI development toolkit. Inspect PBIX files and author and lint native PBIP projects (TMDL semantic models and PBIR reports) on macOS/Linux. Reconcile DAX results and capture report screenshots on Windows.
 - [finreport-cli](https://github.com/ryangucheng2022-sudo/finreport-cli) — 从公开披露的 A 股财报提取报表，输出标准 Excel 和 JSON。
 
   Extract financial statements from public filings by mainland China A-share companies and export them to standardized Excel and JSON.
