@@ -9,11 +9,15 @@ Ryan at Work is my field journal on enterprise management, from strategy and peo
 | 仓库 / Repo | 版本 / Version | 平台 / Platform | 核心能力 / What It Does |
 | :--- | :--- | :--- | :--- |
 | [dcet-agent-playbook](https://github.com/ryangucheng2022-sudo/dcet-agent-playbook) | `DCET V0.1` | Docs & Templates | 领域能力驱动的 Agent 立项框架、任务书与独立验收清单模板 |
-| [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) | `v0.4.0` | Windows + macOS/Linux | `.pbix` 逆向拆解、PBIP 开发与索引、IBCS/星型模型门禁、DAX 与截图验收 |
+| [business-agent-skill-builder](https://github.com/ryangucheng2022-sudo/business-agent-skill-builder) | `v1.1.0` | Method & Validator | 将真实企业业务流转化为可验证 AI Skill 的 7 步方法论与校验器 |
+| [company-knowledge-to-skill](https://github.com/ryangucheng2022-sudo/company-knowledge-to-skill) | `v0.1.0` | Method & Validator | 多 AI/人工零散知识去重、冲突裁决、脱敏分级与 Skill 化流水线 |
+| [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) | `v0.1.0` | Method & CLI | 从企业存量 PPTX 提取样式指纹与字号白名单，锻造专属 PPT Skill |
+| [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) | `v0.5.0` | Windows + macOS/Linux | `.pbix` 逆向拆解、PBIP 开发与索引、20+ 门禁、ZIP 打包与 DAX/截图验收 |
 | [finreport-cli](https://github.com/ryangucheng2022-sudo/finreport-cli) | `v2.0.0` | Cross-platform | A 股单家/多公司对标 + 美股 SEC EDGAR XBRL 正式财报（Excel + JSON） |
+| [finreport-global](https://github.com/ryangucheng2022-sudo/finreport-global) | `v1.0.0` | Cross-platform | 非 A 股海外同业双源交叉核验、非自然年财季映射与期间汇率对标引擎 |
 | [excel-recalc-gate](https://github.com/ryangucheng2022-sudo/excel-recalc-gate) | `v2.0.0` | Cross-platform | Excel 交付前公式重算闸门、结构质量审计（`excel-qc`）与影响面对比（`excel-diff`） |
-| [omail-cli](https://github.com/ryangucheng2022-sudo/omail-cli) | `v1.3.0` | Cross-platform | 零依赖 Outlook 邮件（含 HTML/内嵌图）与日程 CLI，专为 Agent 输出 JSON |
-| [win-remote-bridge](https://github.com/ryangucheng2022-sudo/win-remote-bridge) | `v0.1.0` | macOS/Linux → Windows | 基于 SSH 的 Windows 安全调度（UTF-8 执行、无损同步、Session 0→1 GUI 穿透） |
+| [omail-cli](https://github.com/ryangucheng2022-sudo/omail-cli) | `v1.4.0` | Cross-platform | 零依赖 Outlook 邮件（含 HTML 排版规范/内嵌图）与日程 CLI，输出 JSON |
+| [win-remote-bridge](https://github.com/ryangucheng2022-sudo/win-remote-bridge) | `v0.2.0` | macOS/Linux → Windows | 基于 SSH 的 Windows 安全调度（UTF-8 执行、无损同步、Session 0→1 多页 GUI 穿透） |
 
 ## 代表作 · Featured project
 
@@ -23,28 +27,43 @@ Ryan at Work is my field journal on enterprise management, from strategy and peo
 
 A practical playbook for turning domain capabilities into verifiable AI agent projects. Includes the one-page DCET V0.1 framework, reusable task brief and acceptance templates, and a worked fictional example.
 
+## 企业 AI 工程方法论 · Enterprise AI Engineering Playbooks
+
+- [business-agent-skill-builder](https://github.com/ryangucheng2022-sudo/business-agent-skill-builder) · `v1.1.0` — 把企业 SOP、底稿和审批流沉淀为有权限边界、来源优先级与数据管道规范的 AI Agent Skill。
+
+  Turn enterprise SOPs, spreadsheets, and approval routines into validated AI agent skills with explicit authority boundaries, source priority, and data-pipeline standards.
+- [company-knowledge-to-skill](https://github.com/ryangucheng2022-sudo/company-knowledge-to-skill) · `v0.1.0` — 从多个 AI 与人类输入中收集组织知识、消解版本冲突、执行隐私分级并打包为可测试 Skill。
+
+  Collect organization-specific knowledge from multiple AI/human sources, reconcile conflicts, enforce privacy controls, and generate tested downstream skills.
+- [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) · `v0.1.0` — 从企业现有 PPT 资产逆向推导版式指纹与字号白名单，生成可回归验收的专属 PPT Skill。
+
+  Reverse-engineer style fingerprints and font-size whitelists from existing PowerPoint decks to forge an organization-specific PPT skill with delivery gates.
+
 ## 开源工具 · Open-source tools
 
 ### 经营分析与报表 · Analytics & reporting
 
-- [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) · `v0.4.0` — 全生命周期 Power BI 工具包与 Agent 技能（支持 Windows 原生与 macOS/Linux）：`.pbix` 逆向拆解、PBIP（TMDL+PBIR）开发与行号索引、IBCS 与星型模型规范、14+ 静态门禁，以及自动化 DAX 对账与截图验收。
+- [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) · `v0.5.0` — 全生命周期 Power BI 工具包与 Agent 技能（支持 Windows 原生与 macOS/Linux）：`.pbix` 逆向拆解、PBIP（TMDL+PBIR）开发与行号索引、20+ 静态门禁（含 UDF/HTML 安全/完整性）、clean ZIP 打包校验，以及自动化 DAX 对账与截图验收。
 
-  Full-lifecycle Power BI CLI & AI Agent Skill (Windows-native + macOS/Linux): reverse-engineer `.pbix`, author & index PBIP (`TMDL`+`PBIR`), enforce IBCS & Star Schema standards with 14+ lint gates, and automate Desktop DAX & screenshot verification.
+  Full-lifecycle Power BI CLI & AI Agent Skill (Windows-native + macOS/Linux): reverse-engineer `.pbix`, author & index PBIP (`TMDL`+`PBIR`), enforce 20+ static gates (incl. DAX UDF, HTML visual security, and file integrity), package verified delivery ZIPs, and automate Desktop DAX & screenshot verification.
 - [finreport-cli](https://github.com/ryangucheng2022-sudo/finreport-cli) · `v2.0.0` — 一条命令获取 A 股（单家与多公司对标）及美股 SEC EDGAR XBRL 公开正式财报（含自动差分推算 Q4），输出标准 Excel 与 JSON。
 
   One-command A-share & US SEC EDGAR XBRL financial statements + multi-company peer comparison (`compare`, `us` with automatic Q4 derivation), exporting standardized Excel and JSON from official filings only.
+- [finreport-global](https://github.com/ryangucheng2022-sudo/finreport-global) · `v1.0.0` — 面向非 A 股海外同业的跨市场财报流水线：东方财富美股 F10 + MSN Finance 双源交叉核验、非自然年财季映射与 ECB/台湾央行期间均价汇率折算（千美元）。
+
+  Cross-market overseas peer financial benchmarking engine: Eastmoney US F10 + MSN Finance cross-check, non-calendar fiscal-year mapping, and period-average FX normalization to USD thousands.
 - [excel-recalc-gate](https://github.com/ryangucheng2022-sudo/excel-recalc-gate) · `v2.0.0` — Excel 交付前质检套件：无头 LibreOffice 公式重算闸门（`recalc-check`）、结构与内容审计（`excel-qc`）、逐格影响面对比（`excel-diff`）与建模规范。
 
   Pre-delivery QA suite for Excel workbooks: headless LibreOffice formula recalculation gate (`recalc-check`), structural QC audit (`excel-qc`), cell-by-cell blast-radius diff (`excel-diff`), and modeling standards.
 
 ### 办公工作流 · Office workflows
 
-- [omail-cli](https://github.com/ryangucheng2022-sudo/omail-cli) · `v1.3.0` — 零依赖 Outlook 邮件与日程 CLI（主力支持世纪互联 M365）：免管理员同意设备码登录、纯文本/HTML 内嵌图片发信、`--dry-run` 防重与 JSON 输出。
+- [omail-cli](https://github.com/ryangucheng2022-sudo/omail-cli) · `v1.4.0` — 零依赖 Outlook 邮件与日程 CLI（支持全球版与世纪互联 M365）：免管理员同意设备码登录、纯文本/HTML 内嵌图片发信、Outlook HTML 排版规范、`--dry-run` 防重与 JSON 输出。
 
-  Zero-dependency Outlook mail & calendar CLI for Microsoft 365 (21Vianet primary): no-admin-consent device-code auth, HTML/CID inline-image send, `--dry-run` safety, and JSON output for agents.
+  Zero-dependency Outlook mail & calendar CLI for Microsoft 365 (21Vianet + Global): no-admin-consent device-code auth, HTML/CID inline-image send, Outlook HTML email spec, `--dry-run` safety, and JSON output for agents.
 
 ### 跨平台执行 · Cross-platform execution
 
-- [win-remote-bridge](https://github.com/ryangucheng2022-sudo/win-remote-bridge) · `v0.1.0` — 让 macOS/Linux 上的 Agent 通过 SSH 安全调度 Windows：UTF-16LE Base64 执行、`tar` 无损中文路径同步、Session 0→1 交互式 GUI 穿透与命令护栏。
+- [win-remote-bridge](https://github.com/ryangucheng2022-sudo/win-remote-bridge) · `v0.2.0` — 让 macOS/Linux 上的 Agent 通过 SSH 安全调度 Windows：UTF-16LE Base64 执行、`tar` 无损中文路径同步、Session 0→1 交互式多页 GUI 穿透与命令护栏。
 
-  Let macOS/Linux AI agents safely control Windows over SSH: UTF-16LE Base64 execution, lossless `tar` UTF-8 sync, Session 0→1 interactive GUI bridge, and command guardrails.
+  Let macOS/Linux AI agents safely control Windows over SSH: UTF-16LE Base64 execution, lossless `tar` UTF-8 sync, Session 0→1 interactive multi-page GUI bridge, and command guardrails.
