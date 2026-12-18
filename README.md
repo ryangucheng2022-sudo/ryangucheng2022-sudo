@@ -23,6 +23,9 @@ Ryan at Work is my field journal on enterprise management, from strategy and peo
 | [web-system-reverse-engineering](https://github.com/ryangucheng2022-sudo/web-system-reverse-engineering) | `v1.0.0` | Cross-platform | 不读源码的浏览器只读网络拦截采证、三态规则建档、洁净室交接与独立行为验收 |
 | [agent-workbench-design](https://github.com/ryangucheng2022-sudo/agent-workbench-design) | `v1.0.0` | Method & Auditor | 企业级 Agent 工作台（L1/L2/L3 同源视图、7 态 HITL 契约、AST/HTML 沙箱静态审计） |
 | [agent-skill-sync](https://github.com/ryangucheng2022-sudo/agent-skill-sync) | `v2.0.0` | Cross-platform | 跨平台 Skill 治理、发前安全门禁（`lint`）、双注册表原子合并与同机单源软链同步 |
+| [agent-runtime-governance](https://github.com/ryangucheng2022-sudo/agent-runtime-governance) | `v1.0.0` | Cross-platform | 运行时只读体检、PreToolUse 安全/零破坏上下文 Hook、防爆窗探针与 Token 账本 |
+| [financial-knowledge-distillation](https://github.com/ryangucheng2022-sudo/financial-knowledge-distillation) | `v1.0.0` | Method & CLI | 历史财务 Excel 底稿静默取证、跨月人工覆盖识别与独立回测逐键核对 |
+| [industry-research-kit](https://github.com/ryangucheng2022-sudo/industry-research-kit) | `v1.0.0` | Method & Validator | 可追溯细分行业研究：证据台账、自下而上模型、四层分离与 Q1–Q7 质量闸门 |
 
 ## 代表作 · Featured project
 
@@ -55,6 +58,15 @@ A practical playbook for turning domain capabilities into verifiable AI agent pr
 - [agent-skill-sync](https://github.com/ryangucheng2022-sudo/agent-skill-sync) · `v2.0.0` — 跨平台 Agent Skill 治理中心：发前安全与隐私扫描（`lint --strict`）、双注册表原子合并与 Antigravity/Codex 同机单源软链同步。
 
   Cross-platform AI Agent skill governance: strict security/privacy pre-publish linter, atomic dual-registry merge, and same-machine symlink sync across Antigravity and Codex.
+- [agent-runtime-governance](https://github.com/ryangucheng2022-sudo/agent-runtime-governance) · `v1.0.0` — 只读 Agent 运行环境体检、`PreToolUse` 凭据拦截与零缓存破坏上下文水位 Hook、轻量防爆窗探针与多会话 Token 账本。
+
+  Read-only AI Agent runtime auditor, PreToolUse secret/plugin guardrails, zero-cache-busting context-budget hook, lightweight probe, and multi-session token ledger.
+- [financial-knowledge-distillation](https://github.com/ryangucheng2022-sudo/financial-knowledge-distillation) · `v1.0.0` — 面向历史财务底稿的只读 OOXML 取证（`workbook_evidence.py`）、跨期公式变常量（人工覆盖）识别与独立回测逐键对账（`check_replay.py`）。
+
+  Read-only forensic OOXML formula extractor, cross-period manual override detector, and Decimal composite-key replay verifier for historical finance workbooks.
+- [industry-research-kit](https://github.com/ryangucheng2022-sudo/industry-research-kit) · `v1.0.0` — 可审计细分行业研究模板与校验器：强制分离事实/估算/判断/建议，含证据台账、自下而上市场模型与 Q1–Q7 质量闸门（附 AI/HPC 电源管理芯片脱敏示例）。
+
+  Auditable industry-research methodology and validator separating facts, estimates, judgments, and recommendations with evidence ledgers, bottom-up sizing, and Q1–Q7 release gates.
 
 ## 开源工具 · Open-source tools
 
