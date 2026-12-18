@@ -11,7 +11,8 @@ Ryan at Work is my field journal on enterprise management, from strategy and peo
 | [dcet-agent-playbook](https://github.com/ryangucheng2022-sudo/dcet-agent-playbook) | `DCET V0.1` | Docs & Templates | 领域能力驱动的 Agent 立项框架、任务书与独立验收清单模板 |
 | [business-agent-skill-builder](https://github.com/ryangucheng2022-sudo/business-agent-skill-builder) | `v1.1.0` | Method & Validator | 将真实企业业务流转化为可验证 AI Skill 的 7 步方法论与校验器 |
 | [company-knowledge-to-skill](https://github.com/ryangucheng2022-sudo/company-knowledge-to-skill) | `v0.1.0` | Method & Validator | 多 AI/人工零散知识去重、冲突裁决、脱敏分级与 Skill 化流水线 |
-| [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) | `v0.1.0` | Method & CLI | 从企业存量 PPTX 提取样式指纹与字号白名单，锻造专属 PPT Skill |
+| [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) | `v0.2.0` | Method & CLI | 从存量 PPTX 提取指纹与白名单，打包锁版改字、PDF 版式拆解、阶段规则切片与冷启动盲审 |
+| [auditable-agent-pipeline](https://github.com/ryangucheng2022-sudo/auditable-agent-pipeline) | `v1.0.0` | Method & Scaffold | 高可靠多阶段 Agent 可审计脚手架（期间锁、两阶段人工确认门禁、确定性校验与防爆窗探针） |
 | [powerbi-agent-kit](https://github.com/ryangucheng2022-sudo/powerbi-agent-kit) | `v0.5.0` | Windows + macOS/Linux | `.pbix` 逆向拆解、PBIP 开发与索引、20+ 门禁、ZIP 打包与 DAX/截图验收 |
 | [finreport-cli](https://github.com/ryangucheng2022-sudo/finreport-cli) | `v2.0.0` | Cross-platform | A 股单家/多公司对标 + 美股 SEC EDGAR XBRL 正式财报（Excel + JSON） |
 | [finreport-global](https://github.com/ryangucheng2022-sudo/finreport-global) | `v1.0.0` | Cross-platform | 非 A 股海外同业双源交叉核验、非自然年财季映射与期间汇率对标引擎 |
@@ -39,9 +40,12 @@ A practical playbook for turning domain capabilities into verifiable AI agent pr
 - [company-knowledge-to-skill](https://github.com/ryangucheng2022-sudo/company-knowledge-to-skill) · `v0.1.0` — 从多个 AI 与人类输入中收集组织知识、消解版本冲突、执行隐私分级并打包为可测试 Skill。
 
   Collect organization-specific knowledge from multiple AI/human sources, reconcile conflicts, enforce privacy controls, and generate tested downstream skills.
-- [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) · `v0.1.0` — 从企业现有 PPT 资产逆向推导版式指纹与字号白名单，生成可回归验收的专属 PPT Skill。
+- [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) · `v0.2.0` — 从企业现有 PPT 资产逆向推导版式指纹与字号白名单，并捆绑锁版改字（`layout.lock.json`）、PDF 矢量拆解、阶段规则切片、16:9 内嵌矢量画布协议与冷启动视觉盲审。
 
-  Reverse-engineer style fingerprints and font-size whitelists from existing PowerPoint decks to forge an organization-specific PPT skill with delivery gates.
+  Reverse-engineer style fingerprints and font-size whitelists from existing PowerPoint decks, bundling lock-protected text editing, PDF layout extraction, phase-sliced rules, a 16:9 inline vector canvas protocol, and cold-start blind visual QA.
+- [auditable-agent-pipeline](https://github.com/ryangucheng2022-sudo/auditable-agent-pipeline) · `v1.0.0` — 面向复杂财务/经营分析与多阶段 AI 工作流的可审计工程脚手架：防错期间锁、两阶段人工确认收集/签核门禁、确定性校验与 `qc_summary.json` 回执、SHA-256 断点缓存、防爆窗数据探针及可运行虚构对账示例。
+
+  Zero-dependency Python scaffold for auditable, fail-closed multi-stage business & accounting pipelines: deterministic period/input guards, two-phase human confirmation gates, accounting identity verifiers (`qc_summary.json`), SHA-256 checkpoints, bounded data probes, and a runnable reconciliation example.
 - [agent-workbench-design](https://github.com/ryangucheng2022-sudo/agent-workbench-design) · `v1.0.0` — 企业级 Agent 工作台设计规范：L1 业务/L2 审计/L3 开发三层同源披露、7 态 HITL 契约与静态 AST/HTML 沙箱门禁审计。
 
   UX architecture for enterprise AI Agent workbenches: L1 Business / L2 Audit / L3 Dev 3-layer progressive disclosure, 7-state HITL FSM, and static AST/HTML sandbox auditor.
