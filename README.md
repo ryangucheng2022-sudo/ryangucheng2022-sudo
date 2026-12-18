@@ -18,6 +18,10 @@ Ryan at Work is my field journal on enterprise management, from strategy and peo
 | [excel-recalc-gate](https://github.com/ryangucheng2022-sudo/excel-recalc-gate) | `v2.0.0` | Cross-platform | Excel 交付前公式重算闸门、结构质量审计（`excel-qc`）与影响面对比（`excel-diff`） |
 | [omail-cli](https://github.com/ryangucheng2022-sudo/omail-cli) | `v1.4.0` | Cross-platform | 零依赖 Outlook 邮件（含 HTML 排版规范/内嵌图）与日程 CLI，输出 JSON |
 | [win-remote-bridge](https://github.com/ryangucheng2022-sudo/win-remote-bridge) | `v0.2.0` | macOS/Linux → Windows | 基于 SSH 的 Windows 安全调度（UTF-8 执行、无损同步、Session 0→1 多页 GUI 穿透） |
+| [editable-ppt-reconstruction](https://github.com/ryangucheng2022-sudo/editable-ppt-reconstruction) | `v1.0.0` | Cross-platform | 现场 PPT 照片、截图与讲授录音 1:1 还原全可编辑高保真 `.pptx` 与视觉校验 PDF |
+| [web-system-reverse-engineering](https://github.com/ryangucheng2022-sudo/web-system-reverse-engineering) | `v1.0.0` | Cross-platform | 不读源码的浏览器只读网络拦截采证、三态规则建档、洁净室交接与独立行为验收 |
+| [agent-workbench-design](https://github.com/ryangucheng2022-sudo/agent-workbench-design) | `v1.0.0` | Method & Auditor | 企业级 Agent 工作台（L1/L2/L3 同源视图、7 态 HITL 契约、AST/HTML 沙箱静态审计） |
+| [agent-skill-sync](https://github.com/ryangucheng2022-sudo/agent-skill-sync) | `v2.0.0` | Cross-platform | 跨平台 Skill 治理、发前安全门禁（`lint`）、双注册表原子合并与同机单源软链同步 |
 
 ## 代表作 · Featured project
 
@@ -38,6 +42,15 @@ A practical playbook for turning domain capabilities into verifiable AI agent pr
 - [ppt-skill-forge](https://github.com/ryangucheng2022-sudo/ppt-skill-forge) · `v0.1.0` — 从企业现有 PPT 资产逆向推导版式指纹与字号白名单，生成可回归验收的专属 PPT Skill。
 
   Reverse-engineer style fingerprints and font-size whitelists from existing PowerPoint decks to forge an organization-specific PPT skill with delivery gates.
+- [agent-workbench-design](https://github.com/ryangucheng2022-sudo/agent-workbench-design) · `v1.0.0` — 企业级 Agent 工作台设计规范：L1 业务/L2 审计/L3 开发三层同源披露、7 态 HITL 契约与静态 AST/HTML 沙箱门禁审计。
+
+  UX architecture for enterprise AI Agent workbenches: L1 Business / L2 Audit / L3 Dev 3-layer progressive disclosure, 7-state HITL FSM, and static AST/HTML sandbox auditor.
+- [web-system-reverse-engineering](https://github.com/ryangucheng2022-sudo/web-system-reverse-engineering) · `v1.0.0` — 不接触原系统源码的受控只读采证、三态规则（`observed`/`inferred`/`unknown`）建档、黑盒复建交接与独立行为验收套件。
+
+  Read-only browser reverse-engineering, tri-state rule extraction, clean-room rebuild handoff, and independent behavioral verification without reading legacy source code.
+- [agent-skill-sync](https://github.com/ryangucheng2022-sudo/agent-skill-sync) · `v2.0.0` — 跨平台 Agent Skill 治理中心：发前安全与隐私扫描（`lint --strict`）、双注册表原子合并与 Antigravity/Codex 同机单源软链同步。
+
+  Cross-platform AI Agent skill governance: strict security/privacy pre-publish linter, atomic dual-registry merge, and same-machine symlink sync across Antigravity and Codex.
 
 ## 开源工具 · Open-source tools
 
@@ -61,6 +74,9 @@ A practical playbook for turning domain capabilities into verifiable AI agent pr
 - [omail-cli](https://github.com/ryangucheng2022-sudo/omail-cli) · `v1.4.0` — 零依赖 Outlook 邮件与日程 CLI（支持全球版与世纪互联 M365）：免管理员同意设备码登录、纯文本/HTML 内嵌图片发信、Outlook HTML 排版规范、`--dry-run` 防重与 JSON 输出。
 
   Zero-dependency Outlook mail & calendar CLI for Microsoft 365 (21Vianet + Global): no-admin-consent device-code auth, HTML/CID inline-image send, Outlook HTML email spec, `--dry-run` safety, and JSON output for agents.
+- [editable-ppt-reconstruction](https://github.com/ryangucheng2022-sudo/editable-ppt-reconstruction) · `v1.0.0` — 将现场投影照片、截图与讲授录音/转写稿 1:1 重建为全可编辑 `.pptx` 与结构化纪要，附带 SHA-256 清单验证的视觉预览 PDF 构建器。
+
+  Reconstruct on-site slide photos and lecture audio into fully editable `.pptx` decks and structured notes, with a SHA-256 verified visual-preview PDF builder.
 
 ### 跨平台执行 · Cross-platform execution
 
